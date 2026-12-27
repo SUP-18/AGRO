@@ -611,8 +611,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 ## 🤝 Contributions
 
 Suggestions, bug reports, and improvements are welcome!
-Feel free to explore the project and help make QuizSpace better.
-QuizSpace is an Online quiz application
+Feel free to explore the project.
 
 ---
 
